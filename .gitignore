@@ -1,6 +1,7 @@
 # Local environment and virtual environment
 .env
 .venv/
+.index/
 
 # Python cache and test cache
 __pycache__/
