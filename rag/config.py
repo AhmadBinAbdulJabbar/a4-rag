@@ -9,6 +9,7 @@ MIN_SCORE = 0.60
 
 EMBED_MODEL = "gemini-embedding-001"
 CHAT_MODEL = "gemini-3.5-flash"
+GROQ_CHAT_MODEL = "openai/gpt-oss-20b"
 
 DOCS_DIR = Path("docs")
 INDEX_DIR = Path(".index")
