@@ -1,0 +1,11 @@
+# Local environment and virtual environment
+.env
+.venv/
+
+# Python cache and test cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS files
+.DS_Store
